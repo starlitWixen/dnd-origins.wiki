@@ -310,35 +310,347 @@ Put It In Your Mouth
 
 ## Frog
 
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are half a block tall, and you have 5 hearts.
+<br>
+<br>
+Amphibious
+<br>
+- You can breathe under water and on land.
+<br>
+<br>
+Aquatic Adaptations
+<br>
+- Your underwater swimming speed and underwater mining speed are increased. You have perfect vision underwater. You do not float or sink unless you want to.
+<br>
+<br>
+Strong Legs
+<br>
+- You have a stronger jump.
+<br>
+<br>
+Leap
+<br>
+- You can launch yourself several blocks upwards.
+</details>
+
 ## Glow Squid
+
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are 2 blocks tall, and you have 5 hearts.
+<br>
+<br>
+Gills
+<br>
+- You can breathe underwater, but not on land.
+<br>
+<br>
+Aquatic Adaptations
+<br>
+- Your underwater swimming speed and underwater mining speed are increased. You have perfect vision underwater. You do not float or sink unless you want to.
+</details>
 
 ## Goat
 
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are 1 block tall, and you have 5 hearts.
+<br>
+<br>
+Leap
+<br>
+- You can launch yourself several blocks upwards.
+<br>
+<br>
+Ram
+<br>
+- You can ram into other entities and briefly deal increased knockback damage.
+</details>
+
 ## Hoglin
+
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are 3 blocks tall, and you have 20 hearts.
+<br>
+<br>
+Tusks
+<br>
+- You deal extra damage with your attacks.
+<br>
+<br>
+Launch
+<br>
+- You can launch enemies into the air.
+<br>
+<br>
+Zombify
+<br>
+- If you stay in the overworld for too long, you become a zoglin.
+</details>
 
 ## Horse
 
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are 2 blocks tall, and you have 10 hearts.
+<br>
+<br>
+Rideable Creature
+<br>
+- Other players can ride you.
+</details>
+
 ## Llama
+
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are 2 blocks tall, and you have 10 hearts.
+<br>
+<br>
+Rideable Creature
+<br>
+- Other players can ride you.
+<br>
+<br>
+Storage
+<br>
+- You have extra storage space available. The contents of this extra storage drop upon death, and upon switching to a Wild Shape beast without this power.
+<br>
+<br>
+Projectile Spit
+<br>
+- You can projectile spit at enemies.
+</details>
 
 ## Mooshroom
 
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are 2 blocks tall, and you have 5 hearts.
+<br>
+<br>
+Milk
+<br>
+- You can milk yourself or be milked by other players by using an empty bucket.
+<br>
+<br>
+Soup
+<br>
+- You can harvest soup from yourself or be be harvested by other players by using an empty bowl.
+</details>
+
 ## Mule
+
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are 2 blocks tall, and you have 10 hearts.
+<br>
+<br>
+Rideable Creature
+<br>
+- Other players can ride you.
+<br>
+<br>
+Storage
+<br>
+- You have extra storage space available. The contents of this extra storage drop upon death, and upon switching to a Wild Shape beast without this power.
+</details>
 
 ## Ocelot
 
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are 1 block tall, and you have 5 hearts.
+<br>
+<br>
+Acrobatics
+<br>
+- You never take fall damage, no matter from which height you fall.
+<br>
+<br>
+Zoomies
+<br>
+- You have the zoomies! You can increase your speed for a short duration.
+<br>
+<br>
+Darkvision
+<br>
+- You have perfect vision in darkness.
+<br>
+<br>
+Greebles
+<br>
+- You can see invisible entities.
+</details>
+
 ## Panda
+
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are 3 blocks tall, and you have 10 hearts.
+</details>
 
 ## Parrot
 
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are 1 block tall, and you have 3 hearts.
+<br>
+<br>
+Imitation
+<br>
+- You can imitate the sounds of other mobs.
+<br>
+<br>
+Aerial Adaptations
+<br>
+- You have wings and can use them to fly, so long as you aren't wearing armor. Sprint while in elytra flight to gain forward propulsion.
+<br>
+<br>
+Nimble
+<br>
+- You are immune to velocity-based damage.
+</details>
+
 ## Pig
+
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are 1 block tall, and you have 5 hearts.
+<br>
+Rideable Creature
+<br>
+- Other players can ride you.
+</details>
 
 ## Polar Bear
 
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are 3 blocks tall, and you have 15 hearts.
+<br>
+<br>
+Thick Fur
+<br>
+- Your thick fur prevents you from being frozen.
+<br>
+<br>
+Claws
+<br>
+- You deal extra damage with your attacks.
+</details>
+
 ## Pufferfish
+
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are half a block tall, and you have 1.5 hearts.
+<br>
+<br>
+Puff
+<br>
+- You can puff up to double your size. You deal thorns and poison damage to attackers when puffed up.
+<br>
+<br>
+Gills
+<br>
+- You can breathe underwater, but not on land.
+<br>
+<br>
+Aquatic Adaptations
+<br>
+- Your underwater swimming speed and underwater mining speed are increased. You have perfect vision underwater. You do not float or sink unless you want to.
+</details>
 
 ## Rabbit
 
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are half a block tall, and you have 5 hearts.
+<br>
+<br>
+Strong Legs
+<br>
+- You have a stronger jump.
+<br>
+<br>
+Leap
+<br>
+- You can launch yourself several blocks upwards.
+</details>
+
 ## Ravager
+
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are 3 blocks tall, and you have 50 hearts.
+<br>
+<br>
+Bite
+<br>
+- You deal extra damage with your attacks.
+<br>
+<br>
+Illager
+<br>
+- Illagers recognize you as one of their own and will not attack you.
+<br>
+<br>
+Rideable Creature
+<br>
+- Other players can ride you.
+</details>
 
 ## Salmon
 
