@@ -1,0 +1,38 @@
+Welcome to the D&amp;D Origins wiki!
+
+Below you will find information on the individual races and classes included in the data pack, as well as their specific abilities.
+
+# Races
+
+- Aarakocra
+- Dragonborn
+- Dwarf
+- Elf
+- Fairy
+- Genasi
+- Gnome
+- Goblin
+- Halfling
+- Loxodon
+- Orc
+- Tabaxi 
+- Tiefling
+- Triton
+- Warforged
+- Human
+
+# Classes
+ 
+- Barbarian
+- Bard
+- Cleric
+- Druid
+- Fighter
+- Monk
+- Paladin
+- Ranger
+- Rogue
+- Sorcerer
+- Witch
+- Wizard
+- Commoner
