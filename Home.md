@@ -33,7 +33,7 @@ Below you will find information on the individual races and classes included in 
 - [Ranger](https://github.com/starlitWixen/dnd-origins/wiki/Ranger)
 - [Rogue](https://github.com/starlitWixen/dnd-origins/wiki/Rogue)
 - [Sorcerer](https://github.com/starlitWixen/dnd-origins/wiki/Sorcerer)
-- Witch
+- [Witch](https://github.com/starlitWixen/dnd-origins/wiki/Witch)
 - Wizard
 - Commoner
 
