@@ -12,7 +12,7 @@ Below you will find information on the individual races and classes included in 
 - [Genasi](https://github.com/starlitWixen/dnd-origins/wiki/Genasi)
 - [Gnome](https://github.com/starlitWixen/dnd-origins/wiki/Gnome)
 - [Goblin](https://github.com/starlitWixen/dnd-origins/wiki/Goblin)
-- Halfling
+- [Halfling](https://github.com/starlitWixen/dnd-origins/wiki/Halfling)
 - Loxodon
 - Orc
 - Tabaxi 
