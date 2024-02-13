@@ -16,4 +16,4 @@ An inspiring magician whose power echoes the music of creation.
 
 # Notes
 
-Bardic Inspiration is an area-of-effect spell that applies to both the caster and anyone within five blocks of them. The effect of the spell depends on the selected "song", each song being named after a music disc found within Minecraft. You learn new songs to cast by finding and right-clicking music discs throughout the world, with rarer discs having multiple and greater effects. Learn more about the available songs and their effects [here](https://github.com/starlitWixen/dnd-origins/wiki/Bardic_Inspiration).
+Bardic Inspiration is an area-of-effect spell that applies to both the caster and anyone within five blocks of them. The effect of the spell depends on the selected "song", each song being named after a music disc found within Minecraft. You learn new songs to cast by finding and right-clicking music discs throughout the world, with rarer discs having multiple and greater effects. Learn more about the available songs and their effects [here](https://github.com/starlitWixen/dnd-origins/wiki/Bardic-Inspiration).
