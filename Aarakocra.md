@@ -1,5 +1,3 @@
-# Aarakocra
-
 A winged people who originated on the Elemental Plane of Air, aarakocra soar through the sky wherever they wander.
 
 # Powers
