@@ -11,7 +11,7 @@ Below you will find information on the individual races and classes included in 
 - [Fairy](https://github.com/starlitWixen/dnd-origins/wiki/Fairy)
 - [Genasi](https://github.com/starlitWixen/dnd-origins/wiki/Genasi)
 - [Gnome](https://github.com/starlitWixen/dnd-origins/wiki/Gnome)
-- Goblin
+- [Goblin](https://github.com/starlitWixen/dnd-origins/wiki/Goblin)
 - Halfling
 - Loxodon
 - Orc
