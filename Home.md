@@ -31,7 +31,7 @@ Below you will find information on the individual races and classes included in 
 - [Monk](https://github.com/starlitWixen/dnd-origins/wiki/Monk)
 - [Paladin](https://github.com/starlitWixen/dnd-origins/wiki/Paladin)
 - [Ranger](https://github.com/starlitWixen/dnd-origins/wiki/Ranger)
-- Rogue
+- [Rogue](https://github.com/starlitWixen/dnd-origins/wiki/Rogue)
 - Sorcerer
 - Witch
 - Wizard
