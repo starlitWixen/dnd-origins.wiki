@@ -180,15 +180,133 @@ Darkvision
 
 ## Chicken
 
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are 1 block tall, and you have 2 hearts.
+<br> 
+<br>
+Featherweight
+<br>
+- You fall as gently to the ground as a feather would, unless you sneak.
+<br>
+<br>
+Like Air
+<br>
+- Modifiers to your walking speed also apply while you're airborne.
+<br>
+<br>
+Tailwind
+<br>
+- You are a little bit quicker on foot than others.
+<br>
+<br>
+Lay an Egg
+<br>
+- You can lay an egg.
+</details>
+
 ## Cod
+
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are half a block tall, and you have 1.5 hearts.
+<br>
+<br>
+Gills
+<br>
+- You can breathe underwater, but not on land.
+<br>
+<br>
+Aquatic Adaptations
+<br>
+- Your underwater swimming speed and underwater mining speed are increased. You have perfect vision underwater. You do not float or sink unless you want to.
+</details>
 
 ## Cow
 
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are 2 blocks tall, and you have 5 hearts.
+<br>
+<br>
+Milk
+<br>
+- You can milk yourself or be milked by other players by using an empty bucket.
+</details>
+
 ## Dolphin
+
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are 2 blocks tall, and you have 5 hearts.
+<br>
+<br>
+Bimodal Respiration
+<br>
+- You can breathe under water and on land.
+<br>
+<br>
+Aquatic Adaptations
+<br>
+- Your underwater swimming speed and underwater mining speed are increased. You have perfect vision underwater. You do not float or sink unless you want to.
+<br>
+<br>
+Dolphin's Grace
+<br>
+- You can give the Dolphin's Grace effect to yourself and anything swimming near you.
+</details>
 
 ## Donkey
 
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are 2 blocks tall, and you have 10 hearts.
+<br>
+<br>
+Rideable
+<br>
+- Other players can ride you.
+<br>
+<br>
+Storage
+<br>
+- You have extra storage space available. The contents of this extra storage drop upon death, and upon switching to a Wild Shape beast without this power.
+</details>
+
 ## Fox
+
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are 1 block tall, and you have 5 hearts.
+<br>
+<br>
+Nyoom
+<br>
+- You can increase your speed for a short duration.
+<br>
+<br>
+Put It In Your Mouth
+<br>
+- You have extra storage space available. The contents of this extra storage drop upon death, and upon switching to different Wild Shape.
+</details>
 
 ## Frog
 
