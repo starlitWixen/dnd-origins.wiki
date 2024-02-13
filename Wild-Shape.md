@@ -694,20 +694,220 @@ Shear
 
 ## Skeleton Horse
 
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are 2 blocks tall, and you have 7.5 hearts.
+<br>
+<br>
+Undead Attributes
+<br>
+- You are undead. You do not need to breathe, and you are affected by the Smite enchantment.
+<br>
+<br>
+High Density
+<br>
+- You can stay underwater indefinitely, but you are unable to float.
+<br> 
+<br>
+Rideable Creature
+<br>
+- Other players can ride you.
+</details>
+
 ## Sniffer
+
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are 2 blocks tall, and you have 7 hearts.
+<br>
+<br>
+Dig
+<br>
+- You are periodically able to dig and find ancient seeds.
+</details>
 
 ## Spider
 
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are 1 block tall, and you have 6 hearts.
+<br>
+<br>
+Climbing
+<br>
+- You are able to climb up any kind of wall, not just ladders.
+<br>
+<br>
+Darkvision
+<br>
+- You have perfect vision in darkness.
+</details>
+
 ## Squid
+
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are 2 blocks tall, and you have 5 hearts.
+<br>
+<br>
+Gills
+<br>
+- You can breathe underwater, but not on land.
+<br>
+<br>
+Aquatic Adaptations
+<br>
+- Your underwater swimming speed and underwater mining speed are increased. You have perfect vision underwater. You do not float or sink unless you want to.
+</details>
 
 ## Strider
 
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are 2 blocks tall, and you have 10 hearts.
+<br>
+<br>
+Lava Walker
+<br>
+- You can quickly move over lava without sinking.
+<br>
+<br>
+Rideable Creature
+<br>
+- Other players can ride you.
+<br>
+<br>
+Hydrophobia
+<br>
+- You receive damage over time while in contact with water.
+</details>
+
 ## Tadpole
+
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are half a block tall, and you have 3 hearts.
+<br>
+<br>
+Gills
+<br>
+- You can breathe underwater, but not on land.
+<br>
+<br>
+Aquatic Adaptations
+<br>
+- Your underwater swimming speed and underwater mining speed are increased. You have perfect vision underwater. You do not float or sink unless you want to.
+<br>
+<br>
+Metamorphosis
+<br>
+- If you spend enough time as a tadpole, eventually you turn into a frog.
+</details>
 
 ## Tropical Fish
 
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are half a block tall, and you have 1.5 hearts.
+<br>
+<br>
+Gills
+<br>
+- You can breathe underwater, but not on land.
+<br>
+<br>
+Aquatic Adaptations
+<br>
+- Your underwater swimming speed and underwater mining speed are increased. You have perfect vision underwater. You do not float or sink unless you want to.
+</details>
+
 ## Turtle
+
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are 1 block tall, and you have 15 hearts.
+<br>
+<br>
+Bimodal Respiration
+<br>
+- You can breathe under water and on land.
+<br>
+<br>
+Aquatic Adaptations
+<br>
+- Your underwater swimming speed and underwater mining speed are increased. You have perfect vision underwater. You do not float or sink unless you want to.
+</details>
 
 ## Wolf
 
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are 1 block tall, and you have 10 hearts.
+<br>
+<br>
+Bite
+<br>
+- You deal extra damage with your attacks.
+<br>
+<br>
+Strong Stomach
+<br>
+- You can eat any food item without suffering any negative effects.
+</details>
+
 ## Zoglin
+
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are 3 blocks tall, and you have 20 hearts.
+<br>
+<br>
+Undead Attributes
+<br>
+- You are undead. You do not need to breathe, and you are affected by the Smite enchantment. Additionally, you are immune to fire and lava.
+<br>
+<br>
+Tusks
+<br>
+- You deal extra damage with your attacks.
+<br>
+<br>
+Launch
+<br>
+- You can launch enemies into the air.
+<br>
+<br>
+Cure
+<br>
+- You can cure your zombification by consuming a golden apple while afflicted with the Weakness affect.
+</details>
