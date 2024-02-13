@@ -18,7 +18,7 @@ Below you will find information on the individual races and classes included in 
 - [Tabaxi](https://github.com/starlitWixen/dnd-origins/wiki/Tabaxi)
 - [Tiefling](https://github.com/starlitWixen/dnd-origins/wiki/Tiefling)
 - [Triton](https://github.com/starlitWixen/dnd-origins/wiki/Triton)
-- Warforged
+- [Warforged](https://github.com/starlitWixen/dnd-origins/wiki/Warforged)
 - Human
 
 # Classes
