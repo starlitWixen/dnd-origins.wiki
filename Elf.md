@@ -52,7 +52,7 @@ Dark elves, also known as drow, are infused with the magic of the Underdark, an 
 
 - You are immune to the blindness and darkness effects.
 
-Sunlight Sensitivity
+**Sunlight Sensitivity**
 
 - You deal less damage when in direct sunlight.
 
