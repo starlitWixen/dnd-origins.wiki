@@ -4,7 +4,7 @@ Below you will find information on the individual races and classes included in 
 
 # Races
 
-- Aarakocra
+- [Aarakocra](https://github.com/starlitWixen/dnd-origins/wiki/Aarakocra)
 - Dragonborn
 - Dwarf
 - Elf
