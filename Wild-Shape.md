@@ -4,7 +4,21 @@ Wild Shape allows the player to "shapeshift" into various mobs that would fall u
 
 ## Axolotl
 
-### Powers
+<details>
+<summary>Powers</summary>
+<br>
+Amphibious
+<br>
+- You can breathe under water and on land.
+<br>
+Aquatic Adaptations
+<br>
+- Your underwater swimming speed and underwater mining speed are increased. You have perfect vision underwater. You do not float or sink unless you want to.
+<br>
+Play Dead
+<br>
+- You can freeze in place and regenerate health.
+</details>
 
 ## Bat
 
