@@ -25,7 +25,7 @@ Below you will find information on the individual races and classes included in 
  
 - [Barbarian](https://github.com/starlitWixen/dnd-origins/wiki/Barbarian)
 - [Bard](https://github.com/starlitWixen/dnd-origins/wiki/Bard)
-- Cleric
+- [Cleric](https://github.com/starlitWixen/dnd-origins/wiki/Cleric)
 - Druid
 - Fighter
 - Monk
