@@ -19,7 +19,7 @@ Below you will find information on the individual races and classes included in 
 - [Tiefling](https://github.com/starlitWixen/dnd-origins/wiki/Tiefling)
 - [Triton](https://github.com/starlitWixen/dnd-origins/wiki/Triton)
 - [Warforged](https://github.com/starlitWixen/dnd-origins/wiki/Warforged)
-- Human
+- [Human](https://github.com/starlitWixen/dnd-origins/wiki/Human)
 
 # Classes
  
