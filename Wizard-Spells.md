@@ -42,7 +42,7 @@ The following is the complete list of wizard spells, ordered by what school of m
 - Quick Charge
 - Sweeping Edge
 
-* This enchantment is not implemented in a version of the game that Origins has released in, and has only been added in preparation for that update.
+\* This enchantment is not implemented in a version of Minecraft that Origins has released in, and has only been added in preparation for that update.
 
 ## Evocation
 
