@@ -8,7 +8,7 @@ Below you will find information on the individual races and classes included in 
 - [Dragonborn](https://github.com/starlitWixen/dnd-origins/wiki/Dragonborn)
 - [Dwarf](https://github.com/starlitWixen/dnd-origins/wiki/Dwarf)
 - [Elf](https://github.com/starlitWixen/dnd-origins/wiki/Elf)
-- Fairy
+- [Fairy](https://github.com/starlitWixen/dnd-origins/wiki/Fairy)
 - Genasi
 - Gnome
 - Goblin
