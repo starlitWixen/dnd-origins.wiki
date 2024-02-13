@@ -39,7 +39,7 @@ Below you will find information on the individual races and classes included in 
 
 # Class Features
 
-- Bardic Inspiration
+- [Bardic Inspiration](https://github.com/starlitWixen/dnd-origins/wiki/Bardic-Inspiration)
 - Wild Shape
 - Favored Enemy
 - Metamagic
