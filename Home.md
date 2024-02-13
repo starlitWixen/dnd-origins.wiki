@@ -36,3 +36,12 @@ Below you will find information on the individual races and classes included in 
 - Witch
 - Wizard
 - Commoner
+
+# Class Features
+
+- Bardic Inspiration
+- Wild Shape
+- Favored Enemy
+- Metamagic
+- Sorcerer Spells
+- Wizard Spells
