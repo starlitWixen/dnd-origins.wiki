@@ -11,9 +11,11 @@ Amphibious
 <br>
 - You can breathe under water and on land.
 <br>
+<br>
 Aquatic Adaptations
 <br>
 - Your underwater swimming speed and underwater mining speed are increased. You have perfect vision underwater. You do not float or sink unless you want to.
+<br>
 <br>
 Play Dead
 <br>
