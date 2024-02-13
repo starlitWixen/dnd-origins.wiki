@@ -7,6 +7,11 @@ Wild Shape allows the player to "shapeshift" into various mobs that would fall u
 <details>
 <summary>Powers</summary>
 <br>
+Stats
+<br>
+- You are 1 block tall, and you have 7 hearts.
+<br>
+<br>
 Amphibious
 <br>
 - You can breathe under water and on land.
@@ -24,156 +29,219 @@ Play Dead
 
 ## Bat
 
-### Powers
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are half a block tall, and you have 3 hearts.
+<br>
+<br>
+Sonar
+<br>
+- You can make a sound that allows you to see the locations of all nearby entities.
+<br>
+<br>
+Aerial Adaptations
+<br>
+- You have wings and can use them to fly, so long as you aren't wearing armor. Sprint while in elytra flight to gain forward propulsion.
+<br>
+<br>
+Nimble
+<br>
+- You are immune to velocity-based damage.
+<br>
+<br>
+Darkvision
+<br>
+- You have perfect vision in darkness.
+</details>
 
 ## Bee
 
-### Powers
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are half a block tall, and you have 5 hearts.
+<br>
+<br>
+Honeymaker
+<br>
+- You can pollinate flowers and make honey products.
+<br>
+- Right click a flower to pollinate it. Once you've reached max pollen level, right click to create a honey product.
+<br>
+- Harvest your honey while holding a bottle to create a honey bottle, or otherwise to create honeycomb.
+<br>
+<br>
+Stinger
+<br>
+- You have a stinger that you can use to damage and poison enemies. However, you will die if you use it.
+<br>
+- This power operates on a toggle so as to prevent accidental activations.
+<br>
+<br>
+Hover
+<br>
+- You can float upwards by holding space.
+<br>
+<br>
+Featherweight
+<br>
+- You fall as gently to the ground as a feather would, unless you sneak.
+<br>
+<br>
+Like Air
+<br>
+- Modifiers to your walking speed also apply while you're airborne.
+</details>
 
 ## Camel
 
-### Powers
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are 3 blocks tall, and you have 16 hearts.
+<br>
+<br>
+Rideable Creature
+<br>
+- Other players can ride you.
+<br>
+<br>
+Dash
+<br>
+- You can dash forward.
+</details>
 
 ## Cat
 
-### Powers
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are 1 block tall, and you have 5 hearts.
+<br>
+<br>
+Acrobatics
+<br>
+- You never take fall damage, no matter from which height you fall.
+<br>
+<br>
+Zoomies
+<br>
+- You have the zoomies! You can increase your speed for a short duration.
+<br>
+<br>
+Darkvision
+<br>
+- You have perfect vision in darkness.
+<br>
+<br>
+Greebles
+<br>
+- You can see invisible entities.
+</details>
 
 ## Cave Spider
 
-### Powers
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are 1 block tall, and you have 6 hearts.
+<br>
+<br>
+Climbing
+<br>
+- You are able to climb up any kind of wall, not just ladders.
+<br>
+<br>
+Venom Glands
+<br>
+- You are able to poison enemies for a short duration when attacking.
+<br>
+<br>
+Venom Immunity
+<br>
+- You do not take damage from venoms and poisons.
+<br>
+<br>
+Darkvision
+<br>
+- You have perfect vision in darkness.
+</details>
 
 ## Chicken
 
-### Powers
-
 ## Cod
-
-### Powers
 
 ## Cow
 
-### Powers
-
 ## Dolphin
-
-### Powers
 
 ## Donkey
 
-### Powers
-
 ## Fox
-
-### Powers
 
 ## Frog
 
-### Powers
-
 ## Glow Squid
-
-### Powers
 
 ## Goat
 
-### Powers
-
 ## Hoglin
-
-### Powers
 
 ## Horse
 
-### Powers
-
 ## Llama
-
-### Powers
 
 ## Mooshroom
 
-### Powers
-
 ## Mule
-
-### Powers
 
 ## Ocelot
 
-### Powers
-
 ## Panda
-
-### Powers
 
 ## Parrot
 
-### Powers
-
 ## Pig
-
-### Powers
 
 ## Polar Bear
 
-### Powers
-
 ## Pufferfish
-
-### Powers
 
 ## Rabbit
 
-### Powers
-
 ## Ravager
-
-### Powers
 
 ## Salmon
 
-### Powers
-
 ## Sheep
-
-### Powers
 
 ## Skeleton Horse
 
-### Powers
-
 ## Sniffer
-
-### Powers
 
 ## Spider
 
-### Powers
-
 ## Squid
-
-### Powers
 
 ## Strider
 
-### Powers
-
 ## Tadpole
-
-### Powers
 
 ## Tropical Fish
 
-### Powers
-
 ## Turtle
-
-### Powers
 
 ## Wolf
 
-### Powers
-
 ## Zoglin
-
-### Powers
