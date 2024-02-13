@@ -29,7 +29,7 @@ Below you will find information on the individual races and classes included in 
 - [Druid](https://github.com/starlitWixen/dnd-origins/wiki/Druid)
 - [Fighter](https://github.com/starlitWixen/dnd-origins/wiki/Fighter)
 - [Monk](https://github.com/starlitWixen/dnd-origins/wiki/Monk)
-- Paladin
+- [Paladin](https://github.com/starlitWixen/dnd-origins/wiki/Paladin)
 - Ranger
 - Rogue
 - Sorcerer
