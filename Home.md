@@ -15,7 +15,7 @@ Below you will find information on the individual races and classes included in 
 - [Halfling](https://github.com/starlitWixen/dnd-origins/wiki/Halfling)
 - [Loxodon](https://github.com/starlitWixen/dnd-origins/wiki/Loxodon)
 - [Orc](https://github.com/starlitWixen/dnd-origins/wiki/Orc)
-- Tabaxi 
+- [Tabaxi](https://github.com/starlitWixen/dnd-origins/wiki/Tabaxi)
 - Tiefling
 - Triton
 - Warforged
