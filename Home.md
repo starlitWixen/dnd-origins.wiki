@@ -26,7 +26,7 @@ Below you will find information on the individual races and classes included in 
 - [Barbarian](https://github.com/starlitWixen/dnd-origins/wiki/Barbarian)
 - [Bard](https://github.com/starlitWixen/dnd-origins/wiki/Bard)
 - [Cleric](https://github.com/starlitWixen/dnd-origins/wiki/Cleric)
-- Druid
+- [Druid](https://github.com/starlitWixen/dnd-origins/wiki/Druid)
 - Fighter
 - Monk
 - Paladin
@@ -40,7 +40,7 @@ Below you will find information on the individual races and classes included in 
 # Class Features
 
 - [Bardic Inspiration](https://github.com/starlitWixen/dnd-origins/wiki/Bardic-Inspiration)
-- Wild Shape
+- [Wild Shape](https://github.com/starlitWixen/dnd-origins/wiki/Wild-Shape)
 - Favored Enemy
 - Metamagic
 - Sorcerer Spells
