@@ -34,7 +34,7 @@ Below you will find information on the individual races and classes included in 
 - [Rogue](https://github.com/starlitWixen/dnd-origins/wiki/Rogue)
 - [Sorcerer](https://github.com/starlitWixen/dnd-origins/wiki/Sorcerer)
 - [Witch](https://github.com/starlitWixen/dnd-origins/wiki/Witch)
-- Wizard
+- [Wizard](https://github.com/starlitWixen/dnd-origins/wiki/Wizard)
 - Commoner
 
 # Class Features
@@ -44,4 +44,4 @@ Below you will find information on the individual races and classes included in 
 - [Favored Enemy](https://github.com/starlitWixen/dnd-origins/wiki/Favored-Enemy)
 - [Metamagic](https://github.com/starlitWixen/dnd-origins/wiki/Metamagic)
 - [Sorcerer Spells](https://github.com/starlitWixen/dnd-origins/wiki/Sorcerer-Spells)
-- Wizard Spells
+- [Wizard Spells](https://github.com/starlitWixen/dnd-origins/wiki/Wizard-Spells)
