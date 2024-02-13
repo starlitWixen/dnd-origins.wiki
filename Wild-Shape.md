@@ -654,7 +654,43 @@ Rideable Creature
 
 ## Salmon
 
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are half a block tall, and you have 1.5 hearts.
+<br>
+<br>
+Gills
+<br>
+- You can breathe underwater, but not on land.
+<br>
+<br>
+Aquatic Adaptations
+<br>
+- Your underwater swimming speed and underwater mining speed are increased. You have perfect vision underwater. You do not float or sink unless you want to.
+</details>
+
 ## Sheep
+
+<details>
+<summary>Powers</summary>
+<br>
+Stats
+<br>
+- You are 2 blocks tall, and you have 4 hearts.
+<br>
+<br>
+Dye
+<br>
+- You or other players can dye your wool different colors.
+<br>
+<br>
+Shear
+<br>
+- You can shear yourself or other players can shear you for wool. You can regrow your coat by eating grass.
+</details>
 
 ## Skeleton Horse
 
