@@ -26,11 +26,11 @@ Your draconic ancestor was a black dragon, and your elemental affinity is poison
 
 ### Powers
 
-#### Breath Weapon
+**Breath Weapon**
 
 - You can exhale destructive poisonous energy.
 
-#### Damage Resistance
+**Damage Resistance**
 
 - You are immune to damage from poison.
 
@@ -40,11 +40,11 @@ Your draconic ancestor was a blue dragon, and your elemental affinity is lightni
 
 ### Powers
 
-#### Breath Weapon
+**Breath Weapon**
 
 - You can exhale destructive energy in the form of bolts of lightning.
 
-#### Damage Resistance
+**Damage Resistance**
 
 - You are immune to damage from lightning.
 
@@ -54,11 +54,11 @@ Your draconic ancestor was a bronze dragon, and your elemental affinity is light
 
 ### Powers
 
-#### Breath Weapon
+**Breath Weapon**
 
 - You can exhale destructive energy in the form of bolts of lightning.
 
-#### Damage Resistance
+**Damage Resistance**
 
 - You are immune to damage from lightning.
 
@@ -68,11 +68,11 @@ Your draconic ancestor was a gold dragon, and your elemental affinity is fire.
 
 ### Powers
 
-#### Breath Weapon
+**Breath Weapon**
 
 - You can exhale destructive fiery energy.
 
-#### Damage Resistance
+**Damage Resistance**
 
 - You are immune to damage from fire.
 
@@ -82,11 +82,11 @@ Your draconic ancestor was a green dragon, and your elemental affinity is poison
 
 ### Powers
 
-#### Breath Weapon
+**Breath Weapon**
 
 - You can exhale destructive poisonous energy.
 
-#### Damage Resistance
+**Damage Resistance**
 
 - You are immune to damage from poison.
 
@@ -96,11 +96,11 @@ Your draconic ancestor was a red dragon, and your elemental affinity is fire.
 
 ### Powers
 
-#### Breath Weapon
+**Breath Weapon**
 
 - You can exhale destructive fiery energy.
 
-#### Damage Resistance
+**Damage Resistance**
 
 - You are immune to damage from fire.
 
@@ -110,11 +110,11 @@ Your draconic ancestor was a silver dragon, and your elemental affinity is cold.
 
 ### Powers
 
-#### Breath Weapon
+**Breath Weapon**
 
 - You can exhale destructive freezing energy.
 
-#### Damage Resistance
+**Damage Resistance**
 
 - You are immune to damage from cold.
 
@@ -125,11 +125,11 @@ Your draconic ancestor was a white dragon, and your elemental affinity is cold.
 
 ### Powers
 
-#### Breath Weapon
+**Breath Weapon**
 
 - You can exhale destructive freezing energy.
 
-#### Damage Resistance
+**Damage Resistance**
 
 - You are immune to damage from cold.
 
