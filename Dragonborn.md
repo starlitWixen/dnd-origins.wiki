@@ -36,6 +36,18 @@ Your draconic ancestor was a black dragon, and your elemental affinity is poison
 
 ## Blue Dragonborn
 
+Your draconic ancestor was a blue dragon, and your elemental affinity is lightning.
+
+### Powers
+
+#### Breath Weapon
+
+- You can exhale destructive energy in the form of bolts of lightning.
+
+#### Damage Resistance
+
+- You are immune to damage from lightning.
+
 ## Bronze Dragonborn
 
 ## Gold Dragonborn
