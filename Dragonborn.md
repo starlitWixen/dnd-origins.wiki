@@ -50,12 +50,89 @@ Your draconic ancestor was a blue dragon, and your elemental affinity is lightni
 
 ## Bronze Dragonborn
 
+Your draconic ancestor was a bronze dragon, and your elemental affinity is lightning.
+
+### Powers
+
+#### Breath Weapon
+
+- You can exhale destructive energy in the form of bolts of lightning.
+
+#### Damage Resistance
+
+- You are immune to damage from lightning.
+
 ## Gold Dragonborn
+
+Your draconic ancestor was a gold dragon, and your elemental affinity is fire.
+
+### Powers
+
+#### Breath Weapon
+
+- You can exhale destructive fiery energy.
+
+#### Damage Resistance
+
+- You are immune to damage from fire.
 
 ## Green Dragonborn
 
+Your draconic ancestor was a green dragon, and your elemental affinity is poison.
+
+### Powers
+
+#### Breath Weapon
+
+- You can exhale destructive poisonous energy.
+
+#### Damage Resistance
+
+- You are immune to damage from poison.
+
 ## Red Dragonborn
+
+Your draconic ancestor was a red dragon, and your elemental affinity is fire.
+
+### Powers
+
+#### Breath Weapon
+
+- You can exhale destructive fiery energy.
+
+#### Damage Resistance
+
+- You are immune to damage from fire.
 
 ## Silver Dragonborn
 
+Your draconic ancestor was a silver dragon, and your elemental affinity is cold.
+
+### Powers
+
+#### Breath Weapon
+
+- You can exhale destructive freezing energy.
+
+#### Damage Resistance
+
+- You are immune to damage from cold.
+
 ## White Dragonborn
+
+
+Your draconic ancestor was a white dragon, and your elemental affinity is cold.
+
+### Powers
+
+#### Breath Weapon
+
+- You can exhale destructive freezing energy.
+
+#### Damage Resistance
+
+- You are immune to damage from cold.
+
+# Notes
+
+- Your scale color doesn't actually affect the color of your skin. 
