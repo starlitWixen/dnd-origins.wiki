@@ -135,4 +135,4 @@ Your draconic ancestor was a white dragon, and your elemental affinity is cold.
 
 # Notes
 
-Your scale color doesn't actually affect the color of your skin. 
+Your scale color doesn't actually affect the color of your Minecraft skin. 
