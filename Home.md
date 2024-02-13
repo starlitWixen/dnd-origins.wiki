@@ -16,7 +16,7 @@ Below you will find information on the individual races and classes included in 
 - [Loxodon](https://github.com/starlitWixen/dnd-origins/wiki/Loxodon)
 - [Orc](https://github.com/starlitWixen/dnd-origins/wiki/Orc)
 - [Tabaxi](https://github.com/starlitWixen/dnd-origins/wiki/Tabaxi)
-- Tiefling
+- [Tiefling](https://github.com/starlitWixen/dnd-origins/wiki/Tiefling)
 - Triton
 - Warforged
 - Human
