@@ -10,7 +10,7 @@ Below you will find information on the individual races and classes included in 
 - [Elf](https://github.com/starlitWixen/dnd-origins/wiki/Elf)
 - [Fairy](https://github.com/starlitWixen/dnd-origins/wiki/Fairy)
 - [Genasi](https://github.com/starlitWixen/dnd-origins/wiki/Genasi)
-- Gnome
+- [Gnome](https://github.com/starlitWixen/dnd-origins/wiki/Gnome)
 - Goblin
 - Halfling
 - Loxodon
