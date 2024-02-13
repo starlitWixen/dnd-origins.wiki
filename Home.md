@@ -27,7 +27,7 @@ Below you will find information on the individual races and classes included in 
 - [Bard](https://github.com/starlitWixen/dnd-origins/wiki/Bard)
 - [Cleric](https://github.com/starlitWixen/dnd-origins/wiki/Cleric)
 - [Druid](https://github.com/starlitWixen/dnd-origins/wiki/Druid)
-- Fighter
+- [Fighter](https://github.com/starlitWixen/dnd-origins/wiki/Fighter)
 - Monk
 - Paladin
 - Ranger
