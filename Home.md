@@ -9,7 +9,7 @@ Below you will find information on the individual races and classes included in 
 - [Dwarf](https://github.com/starlitWixen/dnd-origins/wiki/Dwarf)
 - [Elf](https://github.com/starlitWixen/dnd-origins/wiki/Elf)
 - [Fairy](https://github.com/starlitWixen/dnd-origins/wiki/Fairy)
-- Genasi
+- [Genasi](https://github.com/starlitWixen/dnd-origins/wiki/Genasi)
 - Gnome
 - Goblin
 - Halfling
