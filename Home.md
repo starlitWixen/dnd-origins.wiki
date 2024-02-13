@@ -35,7 +35,7 @@ Below you will find information on the individual races and classes included in 
 - [Sorcerer](https://github.com/starlitWixen/dnd-origins/wiki/Sorcerer)
 - [Witch](https://github.com/starlitWixen/dnd-origins/wiki/Witch)
 - [Wizard](https://github.com/starlitWixen/dnd-origins/wiki/Wizard)
-- Commoner
+- [Commoner](https://github.com/starlitWixen/dnd-origins/wiki/Commoner)
 
 # Class Features
 
