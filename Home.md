@@ -30,7 +30,7 @@ Below you will find information on the individual races and classes included in 
 - [Fighter](https://github.com/starlitWixen/dnd-origins/wiki/Fighter)
 - [Monk](https://github.com/starlitWixen/dnd-origins/wiki/Monk)
 - [Paladin](https://github.com/starlitWixen/dnd-origins/wiki/Paladin)
-- Ranger
+- [Ranger](https://github.com/starlitWixen/dnd-origins/wiki/Ranger)
 - Rogue
 - Sorcerer
 - Witch
@@ -41,7 +41,7 @@ Below you will find information on the individual races and classes included in 
 
 - [Bardic Inspiration](https://github.com/starlitWixen/dnd-origins/wiki/Bardic-Inspiration)
 - [Wild Shape](https://github.com/starlitWixen/dnd-origins/wiki/Wild-Shape)
-- Favored Enemy
+- [Favored Enemy](https://github.com/starlitWixen/dnd-origins/wiki/Favored-Enemy)
 - Metamagic
 - Sorcerer Spells
 - Wizard Spells
