@@ -14,7 +14,7 @@ Below you will find information on the individual races and classes included in 
 - [Goblin](https://github.com/starlitWixen/dnd-origins/wiki/Goblin)
 - [Halfling](https://github.com/starlitWixen/dnd-origins/wiki/Halfling)
 - [Loxodon](https://github.com/starlitWixen/dnd-origins/wiki/Loxodon)
-- Orc
+- [Orc](https://github.com/starlitWixen/dnd-origins/wiki/Orc)
 - Tabaxi 
 - Tiefling
 - Triton
