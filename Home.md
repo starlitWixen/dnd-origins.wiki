@@ -13,7 +13,7 @@ Below you will find information on the individual races and classes included in 
 - [Gnome](https://github.com/starlitWixen/dnd-origins/wiki/Gnome)
 - [Goblin](https://github.com/starlitWixen/dnd-origins/wiki/Goblin)
 - [Halfling](https://github.com/starlitWixen/dnd-origins/wiki/Halfling)
-- Loxodon
+- [Loxodon](https://github.com/starlitWixen/dnd-origins/wiki/Loxodon)
 - Orc
 - Tabaxi 
 - Tiefling
