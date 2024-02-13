@@ -14,6 +14,8 @@ Elves are a magical people of otherworldly grace, living in the world but not en
 
 - There are four elf subraces: High Elves, Wood Elves, Dark Elves, and Eladrin.
 
+# Subraces
+
 ## High Elf
 
 High elves have keen minds and a mastery of at least the basics of magic.
