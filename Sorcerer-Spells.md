@@ -2,37 +2,32 @@ The following is the complete list of sorcerer spells.
 
 # Spells
 
-## Target: Self
-
 - Absorption
+- Blindness
 - Conduit Power
+- Darkness
 - Dolphin's Grace
 - Fire Resistance
-- Haste
-- Invisibility
-- Jump Boost
-- Luck
-- Night Vision
-- Regeneration
-- Resistance
--  Saturation
-- Slow Falling
-- Speed
-- Strength
-- Water Breathing
-
-## Target: Others
-
-- Blindness
-- Darkness
 - Glowing
+- Haste
 - Hunger
 - Instant Damage
+- Invisibility
+- Jump Boost
 - Levitation
+- Luck
 - Mining Fatigue
 - Nausea
+- Night Vision
 - Poison
+- Regeneration
+- Resistance
+- Saturation
+- Slow Falling
 - Slowness
+- Speed
+- Strength
 - Unluck
+- Water Breathing
 - Weakness
--  Wither
+- Wither
