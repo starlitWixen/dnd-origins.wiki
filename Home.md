@@ -5,6 +5,7 @@ Below you will find information on the individual races and classes included in 
 # Races
 
 - [Aarakocra](https://github.com/starlitWixen/dnd-origins/wiki/Aarakocra)
+- [Aasimar](https://github.com/starlitWixen/dnd-origins/wiki/Aasimar)
 - [Dragonborn](https://github.com/starlitWixen/dnd-origins/wiki/Dragonborn)
 - [Dwarf](https://github.com/starlitWixen/dnd-origins/wiki/Dwarf)
 - [Elf](https://github.com/starlitWixen/dnd-origins/wiki/Elf)
@@ -13,6 +14,7 @@ Below you will find information on the individual races and classes included in 
 - [Gnome](https://github.com/starlitWixen/dnd-origins/wiki/Gnome)
 - [Goblin](https://github.com/starlitWixen/dnd-origins/wiki/Goblin)
 - [Halfling](https://github.com/starlitWixen/dnd-origins/wiki/Halfling)
+- [Kobold](https://github.com/starlitWixen/dnd-origins/wiki/Kobold)
 - [Loxodon](https://github.com/starlitWixen/dnd-origins/wiki/Loxodon)
 - [Orc](https://github.com/starlitWixen/dnd-origins/wiki/Orc)
 - [Tabaxi](https://github.com/starlitWixen/dnd-origins/wiki/Tabaxi)
@@ -22,7 +24,8 @@ Below you will find information on the individual races and classes included in 
 - [Human](https://github.com/starlitWixen/dnd-origins/wiki/Human)
 
 # Classes
- 
+
+- [Artificer](https://github.com/starlitWixen/dnd-origins/wiki/Artificer)
 - [Barbarian](https://github.com/starlitWixen/dnd-origins/wiki/Barbarian)
 - [Bard](https://github.com/starlitWixen/dnd-origins/wiki/Bard)
 - [Cleric](https://github.com/starlitWixen/dnd-origins/wiki/Cleric)
@@ -39,6 +42,7 @@ Below you will find information on the individual races and classes included in 
 
 # Class Features
 
+- [Infusions](https://github.com/starlitWixen/dnd-origins/wiki/Infusions)
 - [Bardic Inspiration](https://github.com/starlitWixen/dnd-origins/wiki/Bardic-Inspiration)
 - [Wild Shape](https://github.com/starlitWixen/dnd-origins/wiki/Wild-Shape)
 - [Favored Enemy](https://github.com/starlitWixen/dnd-origins/wiki/Favored-Enemy)
