@@ -1,4 +1,4 @@
-In the version of the data pack found under the main branch, wizards must choose a school of magic to specialize in, and can only learn spells from that school of magic. In the singleplayer branch, intended largely for use in single-player worlds, the wizard doesn't have this restriction and is able to learn any spell. 
+In the version of the data pack found under the main branch, wizards must choose a school of magic to specialize in, and can only learn spells from that school of magic. In the single-player branch, intended largely for use in single-player worlds, the wizard doesn't have this restriction and is able to learn any spell. 
 
 The following is the complete list of wizard spells, ordered by what school of magic they fall under.
 
