@@ -2,18 +2,18 @@ Some of the smallest draconic creatures in the multiverse, kobolds display their
 
 # Powers
 
-## Slight Build
+### Slight Build
 
 - You are one block tall.
 
-## Darkvision
+### Darkvision
 
 - You have perfect vision in darkness. 
 
-## Tough Scales
+### Tough Scales
 
 - You have tough scales that protect you when you aren't wearing armor. You have extra defense when you aren't wearing armor.
 
-## Draconic Cry
+### Draconic Cry
 
 - You can empower yourself and give yourself strength by letting loose a mighty roar.
